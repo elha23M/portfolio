@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surveillance structurelle et jumeau numérique de la tour Ibn Sina, Ilham Ait Ikene</title>
+  <meta name="description" content="Projet de fin d’études : surveillance structurelle et jumeau numérique de la tour Ibn Sina.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Tangerine:wght@700&amp;family=Caveat+Brush&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <nav class="menu" aria-label="Navigation principale">
+      <span><strong>Ilham</strong> AIT IKENE</span>
+      <a class="actif" href="index.html">Tous les projets</a>
+    </nav>
+    <h1 class="projet-titre"><span>Intégration BIM-IOT-DL pour le monitoring des Immeubles de grande hauteur 
+      
+      </span> - Cas de la tour du Nouveau CHU Ibn Sina - </h1>
+    <p class="projet-resume">Projet de fin d’études chez Terra Modus, Témara, de mars à juillet 2025 Supervisé par Prof Reda YAAGOUBI.</p>
+  </header>
+
+  <main>
+
+    <div class="cadre">
+      <img class="maquette" src="images/pfe-maquette.jpg" alt="Maquette BIM du nouvel hôpital Ibn Sina et de sa tour">
+    </div>
+
+    <div class="etude">
+      <section>
+        <div class="etude-tete">
+          <h2>Le contexte :</h2>
+          <img src="images/icone-contexte.svg" alt="">
+        </div>
+        <div>
+          <p>Ce stage a été effectué au sein de la société <strong>Terra Modus</strong>, dans le cadre du projet de <strong>la Tour du Nouvel Hôpital Ibn Sina</strong>, équipée de capteurs de surveillance, de stations GNSS et de stations météorologiques.</p>
+          <p>Bien que les capteurs inclinomètres installés dans différents étages de la tour aient enregistré des données pendant plus d’un an et demi, celles-ci n’avaient pas encore été exploitées, <strong>alors que l’objectif d’un tel système de surveillance est d’assurer un suivi en continu des mouvements de l’ouvrage</strong>, et de couvrir l’ensemble de la chaîne, de la collecte au traitement, jusqu’à l’analyse et l’interprétation de ces données, afin d’évaluer précisément l’état de santé de l’ouvrage, aussi bien en phase de construction qu’en phase d’exploitation.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="etude-tete">
+          <h2>La problématique :</h2>
+          <img src="images/icone-problematique.svg" alt="">
+        </div>
+        <div>
+          <p class="question">Comment concevoir un système intelligent de surveillance structurelle (SHM), capable d’assurer un suivi précis et en temps réel des immeubles de grande hauteur (IGH), tout en permettant une prévision fiable des mouvements et des déformations futurs ?</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="etude-tete">
+          <h2>Travaux réalisés :</h2>
+          <img src="images/icone-travaux.svg" alt="">
+        </div>
+        <div>
+          <p>À partir du modèle BIM (format Revit) de la tour, des fiches techniques des capteurs installés et des données IoT collectées, les travaux ont consisté à :</p>
+          <ul class="travaux">
+            <li><strong>modéliser les capteurs inclinomètres</strong> avec leurs dimensions exactes sous Revit (création de familles paramétriques).</li>
+            <li><strong>placer ces capteurs dans leurs positions X, Y, Z exactes</strong> à l’intérieur du modèle BIM.</li>
+            <li><strong>relier en temps réel les données</strong> de la base alimentée en continu à la base des capteurs 3D dans Revit.</li>
+            <li><strong>interpoler les mesures des capteurs</strong> afin de reconstruire de manière fluide et continue les déplacements calculés, y compris dans les zones non instrumentées de la tour.</li>
+            <li><strong>prévoir à court terme les données d’inclinaison</strong> à l’aide d’un modèle de Deep Learning, afin d’anticiper les comportements structurels de la tour.</li>
+            <li><strong>assurer une synchronisation dynamique entre le jumeau numérique et son double physique réel</strong> en intégrant les mesures interpolées et prédites directement dans l’environnement Revit, offrant une visualisation enrichie et spatio-temporelle des comportements structurels.</li>
+          </ul>
+          <figure class="resultat">
+            <a href="images/pfe-interpolation.jpg"><img src="images/pfe-interpolation.jpg" alt="Deux graphiques : validation de l’interpolation à l’étage 14 et courbes de déplacement selon la hauteur"></a>
+            <figcaption>Interpolation des déplacements par spline, avec validation à l’étage 14 de la tour.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="etude-tete">
+          <h2>Le système BIM intelligent :</h2>
+          <img src="images/icone-systeme.svg" alt="">
+        </div>
+        <div>
+          <p>Le système BIM développé assure :</p>
+          <ul class="travaux">
+            <li>des visualisations dynamiques (déplacements et inclinaisons),</li>
+            <li>des alertes automatiques en cas d’anomalies,</li>
+            <li>des tableaux de bord interactifs pour l’analyse,</li>
+            <li>et des exports automatisés via des plugins personnalisés.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <div class="etude-tete">
+          <h2>Collaboration et environnement de travail :</h2>
+          <img src="images/icone-collaboration.svg" alt="">
+        </div>
+        <div>
+          <p>Le stage s’est déroulé en présentiel sur une période d’un mois et demi, centrée sur la réalisation des objectifs du projet. Étant donné la nature interdisciplinaire du travail (monitoring, BIM et génie civil), plusieurs échanges ont eu lieu avec le modeleur BIM de la SGTM, la société Prime Zone chargée de l’installation des capteurs, ainsi qu’avec des ingénieurs en génie civil pour l’interprétation et l’interpolation des données.</p>
+          <p>La phase finale du projet a été poursuivie au laboratoire de topographie de l’IAV, où les ressources matérielles ont été mobilisées pour l’entraînement du modèle d’intelligence artificielle.</p>
+        </div>
+      </section>
+    </div>
+
+    <h2 class="section-titre">Le système en vidéo : </h2>
+    <section class="cadre" aria-label="Le système en vidéo">
+      <div class="grille grille-videos">
+        <article class="carte video-large">
+          <video controls muted playsinline preload="none" poster="images/video-deplacements.jpg">
+            <source src="videos/deplacements.mp4" type="video/mp4">
+          </video>
+          <h3 class="carte-titre"><span>Déplacements</span> par étage</h3>
+          <p>Résultat de l’interpolation : déplacement de chaque étage à une date choisie, évolution dans le temps et coloration de la tour selon l’amplitude.</p>
+        </article>
+        <article class="carte">
+          <video controls muted playsinline preload="none" poster="images/video-synchronisation.jpg">
+            <source src="videos/synchronisation.mp4" type="video/mp4">
+          </video>
+          <h3 class="carte-titre"><span>Synchronisation</span> en temps réel</h3>
+          <p>Les mesures de l’inclinomètre se mettent à jour directement dans les propriétés du capteur sous Revit.</p>
+        </article>
+        <article class="carte">
+          <video controls muted playsinline preload="none" poster="images/video-tableau-de-bord.jpg">
+            <source src="videos/tableau-de-bord.mp4" type="video/mp4">
+          </video>
+          <h3 class="carte-titre"><span>Tableau de bord</span> des capteurs</h3>
+          <p>Inclinaisons, température, état et déplacement local de chaque capteur, réunis dans une seule fenêtre.</p>
+        </article>
+        <article class="carte">
+          <video controls muted playsinline preload="none" poster="images/video-graphiques.jpg">
+            <source src="videos/graphiques.mp4" type="video/mp4">
+          </video>
+          <h3 class="carte-titre"><span>Graphiques</span> par capteur</h3>
+          <p>Évolution du déplacement local et des inclinaisons X, Y et Z dans le temps.</p>
+        </article>
+        <article class="carte">
+          <video controls muted playsinline preload="none" poster="images/video-alertes.jpg">
+            <source src="videos/alertes.mp4" type="video/mp4">
+          </video>
+          <h3 class="carte-titre"><span>Alertes</span> automatiques</h3>
+          <p>L’élément passe au rouge dans la maquette quand le seuil est dépassé, et l’alerte est enregistrée dans la base de données.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+</div>
+<dialog class="zoom" aria-label="Image agrandie">
+  <button type="button">Fermer</button>
+  <img src="" alt="">
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
